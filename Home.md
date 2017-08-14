@@ -21,3 +21,24 @@ Usage
     Move task to an stage where "Consume material" check is activated and moves and analytic lines will be created.
     You can define default locations to consume material in tasks and projects. Locations preference order to consume materials is: locations set in tasks first, locations defined in project second and finally standard locations.
 
+
+
+https://github.com/OCA/account-payment/tree/10.0/account_payment_return
+
+License: AGPL-3
+Returned Customers Payment Orders
+
+This module implements customer receivables returns and allows to send related reconciled account move lines back to a state where the debt is still open, and letting history of it.
+
+This module can be extended adding importers that automatically fills the full returned payment record.
+Usage
+
+Go to Accounting > Customers > Customer Payment Returns, and create a new record, register on each line a paid (reconciled) receivable journal item, and input the amount that is going to be returned.
+
+Another option to fill info is setting references and click match button to find matches with invoices, move lines or moves. This functionality is extended by other modules as account_payment_return_import_sepa_pain
+
+It's possible to add a commission amount on each line.
+
+Next, press button "Confirm" to create a new move line that removes the balance from the bank journal and reconcile items together to show payment history through it.
+
+After confirmation you can access from the payment form view to the move created.
