@@ -87,3 +87,22 @@ Usage
     Go to Project > Search > Tasks.
     Click on the icon with a clock.
     You will see the tasks in the new view.
+
+
+https://github.com/OCA/crm/tree/10.0/crm_phonecall
+
+License: AGPL-3
+# CRM phone calls
+
+    This module allows to manage phone calls in order to analyze them.
+
+Usage
+
+To use this module, you need to:
+
+    Go to Sales > Phone Calls > Logged Calls > Create.
+    If your user has Show Scheduled Calls Menu permission, you will see scheduled calls menu too.
+    In any moment you can schedule another call, schedule a meeting or convert call contact to opportunity.
+    Calls can be categorized and you can manage categories in Sales > Configuration > Leads & Opportunities > Phone Calls > Categories.
+    Calls can be analyzed in Sales > Reports > Phone Calls Analysis.
+
