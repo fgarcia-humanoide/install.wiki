@@ -73,3 +73,17 @@ This module is an alternative to the official module account_analytic_default. T
 Usage
 
 This module allows you to configure an income analytic account and an expense analytic account on products and on product categories. When you select the product in an invoice line, it will check if this product has an income analytic account (for customer invoice/refunds) or an expense analytic account (for supplier invoice/refunds) ; if it doesn't find any, it checks if the category of the product has an income or expense analytic account ; if an analytic account is found, it will be set by default on the invoice line.
+
+
+
+https://github.com/OCA/project/tree/10.0/project_timeline
+
+License: AGPL-3
+# Timeline view for projects
+
+This module extends the standard tasks actions to add the timeline view to them, and also adds the needed fields in the view for handling them.
+Usage
+
+    Go to Project > Search > Tasks.
+    Click on the icon with a clock.
+    You will see the tasks in the new view.
