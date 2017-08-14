@@ -26,7 +26,7 @@ Usage
 https://github.com/OCA/account-payment/tree/10.0/account_payment_return
 
 License: AGPL-3
-Returned Customers Payment Orders
+# Returned Customers Payment Orders
 
 This module implements customer receivables returns and allows to send related reconciled account move lines back to a state where the debt is still open, and letting history of it.
 
