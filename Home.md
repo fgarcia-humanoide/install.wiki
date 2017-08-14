@@ -42,3 +42,17 @@ It's possible to add a commission amount on each line.
 Next, press button "Confirm" to create a new move line that removes the balance from the bank journal and reconcile items together to show payment history through it.
 
 After confirmation you can access from the payment form view to the move created.
+
+
+https://github.com/OCA/project/tree/10.0/project_timeline
+
+License: AGPL-3
+# Timeline view for projects
+
+This module extends the standard tasks actions to add the timeline view to them, and also adds the needed fields in the view for handling them.
+Usage
+
+    Go to Project > Search > Tasks.
+    Click on the icon with a clock.
+    You will see the tasks in the new view.
+
