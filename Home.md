@@ -95,3 +95,39 @@ To use this module, you need to:
     Calls can be categorized and you can manage categories in Sales > Configuration > Leads & Opportunities > Phone Calls > Categories.
     Calls can be analyzed in Sales > Reports > Phone Calls Analysis.
 
+https://github.com/OCA/product-attribute/tree/9.0/product_pricelist_direct_print
+
+# Product Pricelist Direct Print
+
+Print price list from menu option, product templates, products variants or price lists
+Configuration
+
+To configure this module, you need to:
+
+    Go to Apps and install Sales Management
+    Go to Sales > Configuration > Settings
+    Scroll to Quotations & Sales > Sale Price
+    Set Different prices per customer segment or Advanced pricing based on formula
+
+Usage
+
+To use this module, you have several options:
+
+    Go to Sales > Sales > Print Price List
+
+    Go to Sales > Sales > Products
+            Select products in list view
+            Press Print > Price List
+
+    Go to Sales > Sales > Product Variants
+            Select products in list view
+            Press Print > Price List
+
+    Go to Sales > Configuration > Pricelists > Pricelists
+            Select one Pricelist
+            Press Print > Price List
+
+    Go to Sales > Sales > Customers
+            Select one customer
+            Press Print > Price List
+
