@@ -140,3 +140,26 @@ With this module, when a user changes the fiscal position of an invoice, the tax
 Configuration
 
 No specific configuration needed. This module uses the standard configuration of the fiscal positions.
+
+https://github.com/OCA/account-invoicing/tree/10.0/account_invoice_supplierinfo_update
+
+# Update Supplier Info of product from Supplier Invoice
+
+This module allows to automatically update all products information in vendor bill for which the purchase information on the line are different from the supplier information defined in the product form.
+
+It creates a new supplier information line if there is not any or it updates the first one in the list.
+
+This module adds a new button 'Check Supplier Info' in supplier invoice form.
+
+/account_invoice_supplierinfo_update/static/description/supplier_invoice_form.png
+
+When the user clicks on it, he can see the supplier information changes that will apply. Optionally, he can remove some temporary changes, specially, if, for example, a supplier applied an exceptional price change.
+
+/account_invoice_supplierinfo_update/static/description/main_screenshot.png
+
+    blue: Creates a full new supplier info line
+    brown: Updates current settings, displaying price variation (%)
+
+This module adds an extra boolean field 'Supplier Informations Checked' in the 'Other Info' tab inside the supplier invoice form. This field indicates that the prices have been checked and supplierinfo updated (or eventually that the changes have been ignored).
+
+/account_invoice_supplierinfo_update/static/description/supplier_invoice_form_other_info_tab.png
