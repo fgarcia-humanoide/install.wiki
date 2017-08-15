@@ -132,7 +132,7 @@ To use this module, you have several options:
             Press Print > Price List
 
 
-https://github.com/OCA/account-invoicing/blob/10.0/account_invoice_fiscal_position_update/__manifest__.py
+https://github.com/OCA/account-invoicing/blob/10.0/account_invoice_fiscal_position_update/
 
 # Invoice Fiscal Position Update
 
