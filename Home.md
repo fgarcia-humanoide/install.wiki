@@ -163,3 +163,30 @@ When the user clicks on it, he can see the supplier information changes that wil
 This module adds an extra boolean field 'Supplier Informations Checked' in the 'Other Info' tab inside the supplier invoice form. This field indicates that the prices have been checked and supplierinfo updated (or eventually that the changes have been ignored).
 
 /account_invoice_supplierinfo_update/static/description/supplier_invoice_form_other_info_tab.png
+
+https://github.com/OCA/account-financial-tools/tree/10.0/account_credit_control
+
+# Credit Control
+Installation
+
+Just install it
+Configuration
+
+Configure the policies and policy levels in Accounting > Configuration > Credit Control > Credit Control Policies. You can define as many policy levels as you need.
+
+Configure a tolerance for the Credit control and a default policy applied on all partners in each company, under the Accounting tab.
+
+You are able to specify a particular policy for one partner or one invoice.
+Usage
+
+Menu entries are located in Accounting > Adviser > Credit Control.
+
+Create a new "run" in the Credit Control Run menu with the controlling date. Then, use the Compute Credit Lines button. All the credit control lines will be generated. You can find them in the Credit Control Lines menu.
+
+On each generated line, you have many choices:
+
+        Send a email
+        Print a letter
+        Change the state (so you can ignore or reopen lines)
+
+
