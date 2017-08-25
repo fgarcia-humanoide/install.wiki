@@ -219,3 +219,24 @@ Configuration
 Usage
 
 To use this module, you need only to install it. After installation, a red ribbon will be visible on top left corner of every Odoo backend page
+
+https://github.com/OCA/server-tools/tree/10.0/auth_admin_passkey
+
+# Auth Admin - Passkey
+
+This module extends the functionality of users module to support loging in with the administrator password in other user accounts.
+
+    Administrator has now the possibility to login in with any login;
+    By default, Odoo will send a mail to user and admin to indicate them;
+    If a user and the admin have the same password, admin will be informed;
+
+Configuration
+
+To enable notifications for login attempts, you need to:
+
+Go to Settings > General Settings.
+
+Enable the "Send email to admin user" and / or "Send email to user" checkbox
+Usage
+
+To login into a different user account type in the user name of the account and the password of the administrator at the login screen
