@@ -284,7 +284,7 @@ It contains features such as
 
 Configuration
 
-# Navigate to company you would like to set requirements on # Click the Password Policy page # Set the policies to your liking.
+Navigate to company you would like to set requirements on # Click the Password Policy page # Set the policies to your liking.
 
 Password complexity requirements will be enforced upon next password change for any user in that company.
 Settings & Defaults
