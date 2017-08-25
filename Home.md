@@ -198,3 +198,24 @@ This module restores the case_default fields to Project Tasks and project stage 
 Configuration
 
 After installing this module you can assign stage tasks into project stage tab and you can check the default stages for new projects as previously done in Odoo 8.0.
+
+
+https://github.com/OCA/web/tree/10.0/web_environment_ribbon
+
+# Web Environment Ribbon
+
+Mark a Test Environment with a red ribbon on the top left corner in every page
+
+Screenshot
+Installation
+
+No special setup
+Configuration
+
+    You can change the ribbon's name ("TEST") by editing the default system parameter "ribbon.name" (in the menu Settings > Parameters > System Parameters) To hide the ribbon, set this parameter to "False" or delete it.
+    You can customize the ribbon color and background color through system parameters: "ribbon.color", "ribbon.background.color". Fill with valid CSS colors or just set to "False" to use default values.
+    You can add the database name in the ribbon by adding "{db_name}" in the system parameter "ribbon.name".
+
+Usage
+
+To use this module, you need only to install it. After installation, a red ribbon will be visible on top left corner of every Odoo backend page
