@@ -302,4 +302,12 @@ password_minimum 	24 	Amount of hours that must pass until another reset
 Usage
 
 Configure using above instructions for each company that should have password security mandates.
-Try me on Runbot
+
+https://github.com/OCA/project/tree/10.0/project_task_default_stage
+
+# Project Task Default Stage
+
+This module restores the case_default fields to Project Tasks and project stage tab, removed in Odoo 9.0 and later.
+Configuration
+
+After installing this module you can assign stage tasks into project stage tab and you can check the default stages for new projects as previously done in Odoo 8.0.
