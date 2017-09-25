@@ -302,3 +302,12 @@ password_minimum 	24 	Amount of hours that must pass until another reset
 Usage
 
 Configure using above instructions for each company that should have password security mandates.
+
+https://github.com/OCA/web/tree/10.0/web_decimal_numpad_dot
+
+# Numpad Dot as decimal separator
+
+Allows using numpad dot to enter period decimal separator even in localizations where comma is used instead of period.
+Usage
+
+Whenever on a float or monetary input field pressing numpad dot produces the proper decimal separator for the active localization.
