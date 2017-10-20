@@ -314,7 +314,7 @@ Whenever on a float or monetary input field pressing numpad dot produces the pro
 
 https://github.com/OCA/pos/tree/8.0/pos_sequence_ref_number
 
-# POS Sequence Ref Number
+# POS Sequence Ref Number [8]
 
 This module loads the Order Number in the POS, so as to produce and print a sequential POS order number in the POS Ticket.
 Installation
