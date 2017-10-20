@@ -325,4 +325,4 @@ Usage
 The POS number is generated and shown in the printed POS Ticket.
 Known issues / Roadmap
 
-    If the same user loads two sessions of the same POS session using separate browsers, duplicate POS numbers can be created.
+If the same user loads two sessions of the same POS session using separate browsers, duplicate POS numbers can be created.
