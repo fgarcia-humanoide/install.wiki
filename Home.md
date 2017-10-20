@@ -311,3 +311,18 @@ Allows using numpad dot to enter period decimal separator even in localizations 
 Usage
 
 Whenever on a float or monetary input field pressing numpad dot produces the proper decimal separator for the active localization.
+
+https://github.com/OCA/pos/tree/8.0/pos_sequence_ref_number
+
+# POS Sequence Ref Number
+
+This module loads the Order Number in the POS, so as to produce and print a sequential POS order number in the POS Ticket.
+Installation
+
+Nothing special is needed to install this module.
+Usage
+
+The POS number is generated and shown in the printed POS Ticket.
+Known issues / Roadmap
+
+    If the same user loads two sessions of the same POS session using separate browsers, duplicate POS numbers can be created.
