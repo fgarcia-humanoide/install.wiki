@@ -330,7 +330,7 @@ If the same user loads two sessions of the same POS session using separate brows
 
 https://github.com/OCA/project/tree/10.0/project_description
 
-#Project Description
+# Project Description
 
 This module extends the functionality of projects to support setting a description for each project and allow you to search by that description.
 Usage
