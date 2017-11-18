@@ -371,3 +371,26 @@ After installing this module, every project issue will have:
         Project issue sequence
 
 Field "issue_code" is readonly and its value will be filled in accordance with the sequence. For the first time installation, the sequence is automatically configured.
+
+https://github.com/OCA/project/tree/10.0/project_parent
+
+Project Parent
+
+This module introduces parent project views improvements in order to modify and group by.
+Usage
+
+In Kanban View:
+
+    Go to Project > Dashboard
+    Group by "Parent"
+
+In Tree View:
+
+    Go to Project >Configuration > Projects
+    Group by "Parent"
+
+In form View:
+
+    Go to Project > Dashboard
+    Open the projects settings
+    Modify the "Parent" in settings tab
