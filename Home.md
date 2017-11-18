@@ -346,3 +346,28 @@ To search for a project by its description, you need to:
     Go to Project > Project > Projects.
     Enter any word in the search box.
     Select Search Description.
+
+https://github.com/OCA/project/tree/10.0/project_issue_code
+
+# Project Issue Code
+
+This module extends the functionality of project_issue that allows project issue has a code. Issue Code will be automatically filled in accordance with the sequence.
+Installation
+
+To install this module, you need to:
+
+    Clone the repository https://github.com/OCA/project
+    Add the path to this repository in your configuration (addons-path)
+    Update the module list
+    Go to menu Apps
+    Search For Project Issue Code
+    Install the module
+
+Usage
+
+After installing this module, every project issue will have:
+
+        A new field called "issue_code"
+        Project issue sequence
+
+Field "issue_code" is readonly and its value will be filled in accordance with the sequence. For the first time installation, the sequence is automatically configured.
