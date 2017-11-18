@@ -429,3 +429,25 @@ To use this module, you need to:
     Go to Customers and select one or more
     Press 'Action > Customer Activity Statement'
     Indicate if you want to display aging buckets
+
+https://github.com/OCA/account-financial-reporting/tree/10.0/customer_outstanding_statement
+
+# Print Customer Outstanding Statement
+
+The outstanding statement provides details of all outstanding customer receivables up to a particular date. This includes all unpaid invoices, unclaimed refunds and outstanding payments. The list is displayed in chronological order and is split by currencies.
+
+Aging details can be shown in the report, expressed in aging buckets (30 days due, ...), so the customer can review how much is open, due or overdue.
+Configuration
+
+Users willing to access to this report should have proper Accounting & Finance rights:
+
+    Go to Settings / Users and edit your user to add the corresponding access rights as follows.
+    In Application / Accounting & Finance, select Accountant or Adviser options.
+
+Usage
+
+To use this module, you need to:
+
+    Go to Customers and select one or more
+    Press 'Action > Customer Outstanding Statement'
+    Indicate if you want to display aging buckets
