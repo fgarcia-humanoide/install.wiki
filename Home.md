@@ -407,3 +407,25 @@ Accounting --> Reporting --> Taxes Balance
 Select the company, the date range, the target moves and 'open taxes'
 /account_tax_balance/static/description/tax_balance.png
 Try me on Runbot
+
+https://github.com/OCA/account-financial-reporting/tree/10.0/customer_activity_statement
+
+# Print Customer Activity Statement
+
+The activity statement provides details of all activity on the customer receivables between two selected dates. This includes all invoices, refunds and payments. Any outstanding balance dated prior to the chosen statement period will appear as a forward balance at the top of the statement. The list is displayed in chronological order and is split by currencies.
+
+Aging details can be shown in the report, expressed in aging buckets (30 days due, ...), so the customer can review how much is open, due or overdue.
+Configuration
+
+Users willing to access to this report should have proper Accounting & Finance rights:
+
+    Go to Settings / Users and edit your user to add the corresponding access rights as follows.
+    In Application / Accounting & Finance, select Accountant or Adviser options.
+
+Usage
+
+To use this module, you need to:
+
+    Go to Customers and select one or more
+    Press 'Action > Customer Activity Statement'
+    Indicate if you want to display aging buckets
