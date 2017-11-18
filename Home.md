@@ -327,3 +327,22 @@ The POS number is generated and shown in the printed POS Ticket.
 Known issues / Roadmap
 
 If the same user loads two sessions of the same POS session using separate browsers, duplicate POS numbers can be created.
+
+https://github.com/OCA/project/tree/10.0/project_description
+
+#Project Description
+
+This module extends the functionality of projects to support setting a description for each project and allow you to search by that description.
+Usage
+
+To set a description for a project, you need to:
+
+    Go to Project > Project > Projects.
+    Edit or create one.
+    You will see a new Description tab, with an HTML area to set the project's description.
+
+To search for a project by its description, you need to:
+
+    Go to Project > Project > Projects.
+    Enter any word in the search box.
+    Select Search Description.
