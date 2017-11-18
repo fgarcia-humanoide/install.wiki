@@ -394,3 +394,16 @@ In form View:
     Go to Project > Dashboard
     Open the projects settings
     Modify the "Parent" in settings tab
+
+https://github.com/OCA/account-financial-reporting/tree/10.0/account_tax_balance
+
+# Tax Balances
+
+This module allows to compute tax balances within a certain date range. It depends on date_range module and exposes 'compute' methods that can be called by other modules (like localization ones)
+Usage
+
+Accounting --> Reporting --> Taxes Balance
+
+Select the company, the date range, the target moves and 'open taxes'
+/account_tax_balance/static/description/tax_balance.png
+Try me on Runbot
