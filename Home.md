@@ -475,3 +475,34 @@ User preferences
 Upon installation of this module, this preference is already set for the administrator user of the database.
 
 In the background, this preference is mapped to the Technical feature (w/o debug mode) group that this module adds. As an administrator, you can therefore manage this preference from the regular Users and Groups menu items.
+
+https://github.com/OCA/server-tools/tree/10.0/dbfilter_from_header
+
+
+# dbfilter_from_header
+
+This addon lets you pass a dbfilter as a HTTP header.
+
+This is interesting for setups where database names can't be mapped to proxied host names.
+Installation
+
+To install this module, you only need to add it to your addons, and load it as a server-wide module.
+
+This can be done with the load parameter in /etc/odoo.conf or with the --load command-line parameter
+
+load = "web, web_kanban, dbfilter_from_header"
+Configuration
+
+Please keep in mind that the standard odoo dbfilter configuration is still applied before looking at the regular expression in the header.
+
+    For nginx, use:
+
+    proxy_set_header X-Odoo-dbfilter [your filter regex];
+
+    For caddy, use:
+
+    proxy_header X-Odoo-dbfilter [your filter regex]
+
+    For Apache, use:
+
+    RequestHeader set X-Odoo-dbfilter [your filter regex]
