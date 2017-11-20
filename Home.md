@@ -451,3 +451,13 @@ To use this module, you need to:
     Go to Customers and select one or more
     Press 'Action > Customer Outstanding Statement'
     Indicate if you want to display aging buckets
+
+https://github.com/OCA/server-tools/tree/10.0/base_report_auto_create_qweb
+
+# Report qweb auto generation
+
+When creating a report in Settings > Technical > Actions > Reports or Settings > Technical > Reports > Reports it will create an empty Qweb template and the required linking info so that the user does not need to know how to do all the links.
+
+New duplication button added, it enables the possibility of duplicating a report and assigning to the duplicated one a suffix. If the copy option provided by the system is used this will add 'copy' as suffix.
+
+Be careful with this option as it can create many unnecessary Qweb views because it duplicates all the related files to the report you are copying.
